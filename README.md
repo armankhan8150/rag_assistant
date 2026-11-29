@@ -4,9 +4,15 @@ RAG Assistant is a document-grounded question-answering application built with S
 
 The application is designed to minimize unsupported responses by retrieving source chunks first and instructing the language model to answer only from the provided context.
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-healthcare--bot.streamlit.app/)
+
+---
+
 ## Application Screenshot
 
 ![RAG Assistant application interface](data/screenshot.png)
+
+---
 
 ## Features
 
