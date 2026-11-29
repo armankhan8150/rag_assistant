@@ -1,0 +1,8 @@
+Model,Provider,Context Window,Cost (input),Cost (output),Strengths,Best Use Case,Open Source,API Available
+GPT-4o,OpenAI,128k tokens,$5 per 1M tokens,$15 per 1M tokens,"Multimodal, strong reasoning, function calling","Complex reasoning, vision tasks, enterprise apps",No,Yes
+Claude 3.5 Sonnet,Anthropic,200k tokens,$3 per 1M tokens,$15 per 1M tokens,"Long context, coding, safety, instruction following","Long document analysis, coding assistants, agentic tasks",No,Yes
+LLaMA 3.1 70B,Meta,128k tokens,Free (self-hosted) / $0.59 via Groq,Free (self-hosted) / $0.79 via Groq,"Open source, strong performance, fine-tunable","Self-hosted deployments, fine-tuning, research",Yes,"Yes (via Groq, Together AI, Fireworks)"
+Gemini 1.5 Flash,Google,1M tokens,$0.075 per 1M tokens,$0.30 per 1M tokens,"Very large context window, fast, multimodal, cheap","Long document Q&A, RAG with large corpora, real-time apps",No,Yes
+Mistral 7B,Mistral AI,32k tokens,Free (self-hosted),Free (self-hosted),"Lightweight, fast, open source, low resource requirements","Edge deployment, low-latency apps, fine-tuning experiments",Yes,"Yes (via Mistral API, Ollama)"
+LLaMA 3.1 8B (Groq),Meta / Groq,128k tokens,$0.05 per 1M tokens,$0.08 per 1M tokens,"Very fast inference via Groq, free tier available","Prototyping, chatbots, RAG pipelines needing low latency",Yes,Yes (via Groq free tier)
+Qwen2.5 72B,Alibaba,128k tokens,Free (self-hosted),Free (self-hosted),"Strong multilingual, math and coding abilities, fully open","Multilingual apps, code generation, math reasoning",Yes,Yes (via Together AI)

@@ -1,0 +1,47 @@
+AI Engineering Glossary
+========================
+
+RAG (Retrieval-Augmented Generation)
+RAG is a technique that combines a retrieval system with a generative language model. Instead of relying solely on the model's training data, RAG fetches relevant documents from an external knowledge base and uses them as context for the LLM's answer. This reduces hallucination and allows the model to work with private or up-to-date information.
+
+Embedding
+An embedding is a numerical vector representation of text. Similar texts produce similar vectors in embedding space, which allows us to measure semantic similarity using distance metrics like cosine similarity. Models like all-MiniLM-L6-v2 from sentence-transformers produce 384-dimensional embeddings.
+
+Vector Database
+A vector database is a specialised storage system designed to store, index, and search high-dimensional embedding vectors efficiently. Examples include ChromaDB, Pinecone, Weaviate, and FAISS. ChromaDB is open-source and supports persistent local storage.
+
+Chunking
+Chunking is the process of splitting long documents into smaller pieces (chunks) before embedding them. Chunk size is typically 500-1000 characters. Overlapping chunks (by 10-20%) help avoid losing context at chunk boundaries.
+
+LLM (Large Language Model)
+A large language model is a neural network trained on massive text corpora that can understand and generate human language. Examples include GPT-4 (OpenAI), LLaMA (Meta), Gemini (Google), and Mistral. LLMs are the generation component of a RAG pipeline.
+
+System Prompt
+A system prompt is a set of instructions given to the LLM before the user's question. In RAG systems, the system prompt instructs the model to answer only from the provided context, cite sources, and say "I don't know" when the answer is not found.
+
+Hallucination
+Hallucination refers to when an LLM generates confident-sounding but factually incorrect or fabricated information. RAG reduces hallucination by grounding the model's response in retrieved documents.
+
+Fine-tuning
+Fine-tuning is the process of continuing to train a pre-trained LLM on a smaller domain-specific dataset to adapt its behaviour. Unlike RAG, fine-tuning bakes knowledge into the model's weights, which cannot be updated at runtime.
+
+Semantic Search
+Semantic search retrieves documents based on meaning rather than keyword matching. It encodes the query as an embedding and finds documents with the most similar embeddings. This is more robust than BM25 or TF-IDF for understanding intent.
+
+Cosine Similarity
+Cosine similarity measures the angle between two vectors, returning a value from -1 to 1 (or 0 to 1 for non-negative embeddings). A cosine similarity of 1 means the vectors are identical in direction (most similar), while 0 means they are orthogonal (unrelated).
+
+Agent
+In AI, an agent is a system that uses an LLM to reason, plan, and take actions using tools (such as web search, code execution, or database queries). Agents can operate autonomously or with human-in-the-loop supervision.
+
+LangChain
+LangChain is a popular Python framework for building LLM-powered applications. It provides abstractions for chains, agents, memory, document loaders, and vector store integrations, making it easier to build RAG and agentic systems.
+
+LangGraph
+LangGraph is a framework built on top of LangChain for designing stateful, multi-step AI workflows as directed graphs. It is particularly useful for building multi-agent systems and complex decision flows with loops and conditional branching.
+
+Token
+A token is the basic unit of text processed by an LLM. Words are split into subword tokens. Most LLMs have a context window (e.g., 8192 tokens) that limits how much text can be processed in a single call. Pricing for LLM APIs is typically per million tokens.
+
+Prompt Engineering
+Prompt engineering is the practice of designing effective inputs to LLMs to elicit better, more accurate, or more consistent outputs. Techniques include chain-of-thought prompting, few-shot examples, role assignment, and output format specification.
